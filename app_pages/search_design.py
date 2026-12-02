@@ -1,3 +1,4 @@
+"""Search design page: how the two PubMed samples differ and why that matters."""
 import altair as alt
 import pandas as pd
 import streamlit as st

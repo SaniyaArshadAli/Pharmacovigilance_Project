@@ -1,3 +1,4 @@
+"""Overview page: headline numbers, the reactions to review first and the main findings."""
 import streamlit as st
 
 from app_common import DEFAULT_WEIGHTS, component_chart, load, score

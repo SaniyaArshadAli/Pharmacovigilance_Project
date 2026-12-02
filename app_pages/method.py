@@ -1,3 +1,4 @@
+"""Method page: the pipeline steps, limitations and file downloads."""
 import streamlit as st
 
 from app_common import ROOT, load

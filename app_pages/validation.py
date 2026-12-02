@@ -1,3 +1,4 @@
+"""Validation page: how the automatic labels compare with the manual labels."""
 import altair as alt
 import pandas as pd
 import streamlit as st

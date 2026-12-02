@@ -7,8 +7,8 @@ From this folder, using the environment created on this laptop:
 & "$HOME\.venvs\aip\Scripts\python.exe" run_project.py
 ```
 
-This runs the notebook, then builds `Report.pdf` and `Presentation.pptx`. You can also open
-`Warfarin_Signal_MiniProject.ipynb` and choose Run All, then run `make_report.py` and `make_slides.py`.
+This runs the notebook and saves its outputs. You can also open `Warfarin_Signal_MiniProject.ipynb`
+and choose Run All.
 Python 3.10.11 was used; package versions are in `requirements.txt`.
 
 The notebook needs `inputs/`, `results/`, `validation/` and `v1_baseline/` beside it. Keep `results/raw_data.csv`

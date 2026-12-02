@@ -1,9 +1,8 @@
-"""Run the whole project with one command: notebook, then report, then slides.
+"""Run the notebook with one command and save its outputs.
 
     python run_project.py
 
-The notebook cells run in this ordinary Python process, so no Jupyter kernel is needed. Their outputs are saved back
-into the notebook. Opening the notebook and choosing "Run All" gives the same results.
+The cells run in this ordinary Python process, so no Jupyter kernel is needed.
 """
 import ast
 import base64
@@ -11,7 +10,6 @@ import contextlib
 import io
 import linecache
 import os
-import subprocess
 import sys
 from pathlib import Path
 
@@ -67,5 +65,3 @@ def run_notebook(path):
 if __name__ == '__main__':
     os.chdir(Path(__file__).resolve().parent)
     run_notebook(NOTEBOOK)
-    for script in ('make_report.py', 'make_slides.py'):
-        subprocess.run([sys.executable, script], check=True)

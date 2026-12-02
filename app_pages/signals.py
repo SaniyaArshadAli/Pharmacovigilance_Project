@@ -1,3 +1,4 @@
+"""Ranked signals page: sortable ranking, what-if weights, score breakdown and rank stability."""
 import altair as alt
 import pandas as pd
 import streamlit as st

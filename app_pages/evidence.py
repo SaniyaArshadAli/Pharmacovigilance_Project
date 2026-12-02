@@ -1,3 +1,4 @@
+"""Evidence page: filter and read the sentences behind each count, with PubMed links."""
 import streamlit as st
 
 from app_common import LABELS, escape, highlight, load
