@@ -16,7 +16,7 @@ and `results/search_log.csv` so the abstracts stay the same. Colab has not been 
 
 Column meanings are in `DATA_DICTIONARY.md`.
 
-## Streamlit app
+## Streamlit app: https://pharmacovigilanceproject-jgtei7mhdmfnm8airug75p.streamlit.app/ (View the deployed version here)
 From this folder:
 
 ```powershell
