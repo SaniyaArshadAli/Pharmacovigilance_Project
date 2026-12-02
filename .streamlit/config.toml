@@ -1,0 +1,27 @@
+[server]
+headless = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+baseRadius = "10px"
+showWidgetBorder = true
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+
+[theme.light]
+primaryColor = "#1c5cab"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f5f8"
+textColor = "#16202b"
+borderColor = "#dde2e9"
+
+[theme.dark]
+primaryColor = "#3987e5"
+backgroundColor = "#0f141a"
+secondaryBackgroundColor = "#1a222c"
+textColor = "#e8edf3"
+borderColor = "#2e3946"

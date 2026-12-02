@@ -1,0 +1,101 @@
+pmid,year,case_report_tag,kidney_context,Warfarin stopped or switched,Sodium thiosulfate mentioned,Death or mortality mentioned,Healing or improvement mentioned
+24005147,2013,True,Kidney disease or dialysis mentioned,False,True,False,True
+12444385,2002,False,Kidney disease or dialysis mentioned,True,False,False,True
+31384447,2019,False,Kidney disease or dialysis mentioned,False,True,False,True
+30288266,2018,False,Kidney disease or dialysis mentioned,True,True,True,True
+29336027,2018,False,Non-uraemic / normal kidney function stated,False,False,False,False
+26315356,2015,True,Kidney disease or dialysis mentioned,True,True,False,True
+23782317,2013,True,Kidney disease or dialysis mentioned,False,False,False,False
+33748662,2021,True,Non-uraemic / normal kidney function stated,False,False,True,False
+34876341,2022,True,Non-uraemic / normal kidney function stated,False,False,False,True
+39565075,2025,False,Kidney disease or dialysis mentioned,True,False,True,True
+31209952,2019,False,Non-uraemic / normal kidney function stated,False,False,False,True
+18160608,2008,True,Kidney disease or dialysis mentioned,False,False,False,False
+32336746,2020,True,Kidney disease or dialysis mentioned,False,True,True,True
+29058165,2017,False,Kidney disease or dialysis mentioned,False,True,True,False
+12100455,2002,False,Kidney disease or dialysis mentioned,False,False,True,False
+11706300,2001,False,Kidney disease or dialysis mentioned,False,False,True,False
+40351926,2025,True,Kidney disease or dialysis mentioned,False,False,True,False
+23966800,2013,True,Kidney disease or dialysis mentioned,False,False,False,False
+24202137,2014,True,Kidney disease or dialysis mentioned,False,True,True,True
+30834840,2019,True,Non-uraemic / normal kidney function stated,True,False,False,False
+32645129,2021,True,Kidney disease or dialysis mentioned,False,True,True,False
+39776750,2024,False,Non-uraemic / normal kidney function stated,False,False,True,False
+31580546,2019,True,Kidney disease or dialysis mentioned,False,True,False,True
+23581997,2013,True,Kidney disease or dialysis mentioned,False,True,False,False
+34604247,2021,False,Kidney disease or dialysis mentioned,False,False,True,True
+33480097,2021,True,Non-uraemic / normal kidney function stated,False,False,False,False
+33829045,2021,True,Kidney disease or dialysis mentioned,False,False,False,False
+40412723,2025,False,Kidney disease or dialysis mentioned,False,False,False,False
+28976876,2017,True,Kidney disease or dialysis mentioned,False,False,False,True
+42877409,2026,False,Kidney disease or dialysis mentioned,False,False,True,True
+42104624,2026,True,Kidney disease or dialysis mentioned,True,True,False,True
+40062960,2025,True,Non-uraemic / normal kidney function stated,False,False,False,False
+41409958,2025,True,Kidney disease or dialysis mentioned,True,True,False,True
+2309740,1990,False,Kidney disease or dialysis mentioned,False,False,False,True
+36034726,2022,False,Neither mentioned,False,False,False,True
+21872378,2011,False,Kidney disease or dialysis mentioned,True,True,False,False
+37724534,2023,False,Kidney disease or dialysis mentioned,False,True,True,True
+40054925,2025,True,Neither mentioned,False,False,True,True
+27643979,2016,True,Kidney disease or dialysis mentioned,False,False,True,False
+36406917,2022,True,Kidney disease or dialysis mentioned,False,False,False,False
+21652561,2011,True,Kidney disease or dialysis mentioned,False,False,False,False
+39661022,2026,False,Kidney disease or dialysis mentioned,False,True,False,False
+35082944,2021,False,Kidney disease or dialysis mentioned,False,False,False,False
+19317304,2009,True,Non-uraemic / normal kidney function stated,False,False,True,True
+39677159,2024,False,Kidney disease or dialysis mentioned,False,True,True,False
+28049648,2017,False,Kidney disease or dialysis mentioned,False,False,False,False
+18774119,2008,False,Kidney disease or dialysis mentioned,False,False,False,False
+27712638,2016,False,Neither mentioned,False,False,True,False
+27698566,2016,False,Kidney disease or dialysis mentioned,False,True,True,False
+39301455,2024,True,Non-uraemic / normal kidney function stated,False,False,False,False
+25688465,2015,True,Kidney disease or dialysis mentioned,False,False,False,False
+12121396,2002,True,Neither mentioned,False,False,False,False
+29456997,2017,True,Non-uraemic / normal kidney function stated,False,False,False,False
+31165356,2019,False,Non-uraemic / normal kidney function stated,False,False,False,True
+20019019,2010,True,Kidney disease or dialysis mentioned,True,False,False,True
+33815644,2021,True,Kidney disease or dialysis mentioned,False,False,False,False
+17489989,2007,True,Neither mentioned,False,False,True,False
+42572798,2026,False,Kidney disease or dialysis mentioned,False,False,False,False
+26621957,2015,True,Non-uraemic / normal kidney function stated,False,False,True,True
+27826606,2016,False,Kidney disease or dialysis mentioned,False,False,False,True
+31896408,2019,False,Neither mentioned,False,False,False,False
+23548843,2013,False,Kidney disease or dialysis mentioned,False,False,False,False
+12759580,2003,False,Kidney disease or dialysis mentioned,False,False,True,False
+33391959,2020,True,Kidney disease or dialysis mentioned,False,False,False,False
+39606133,2024,True,Kidney disease or dialysis mentioned,False,True,False,False
+36809094,2022,True,Non-uraemic / normal kidney function stated,False,False,False,False
+33564401,2021,False,Kidney disease or dialysis mentioned,False,False,False,True
+37487472,2024,False,Kidney disease or dialysis mentioned,False,False,False,False
+33762282,2021,True,Kidney disease or dialysis mentioned,False,True,True,True
+33130181,2021,False,Kidney disease or dialysis mentioned,False,False,True,False
+40600068,2025,False,Kidney disease or dialysis mentioned,False,True,True,False
+31054085,2019,False,Neither mentioned,False,False,False,False
+27069859,2016,False,Kidney disease or dialysis mentioned,True,False,False,True
+37428027,2023,False,Kidney disease or dialysis mentioned,False,False,True,False
+23430392,2013,False,Kidney disease or dialysis mentioned,False,True,True,False
+31139582,2019,False,Non-uraemic / normal kidney function stated,False,False,True,False
+29594982,2018,True,Kidney disease or dialysis mentioned,True,True,False,True
+22121234,2012,False,Kidney disease or dialysis mentioned,False,False,False,False
+33936903,2021,True,Kidney disease or dialysis mentioned,False,False,False,False
+27321367,2016,True,Non-uraemic / normal kidney function stated,False,True,False,False
+20677545,2010,False,Kidney disease or dialysis mentioned,False,False,True,False
+33641601,2021,False,Kidney disease or dialysis mentioned,False,False,False,False
+37811033,2023,True,Non-uraemic / normal kidney function stated,False,True,False,True
+27080977,2016,False,Kidney disease or dialysis mentioned,False,False,False,False
+39942471,2025,True,Kidney disease or dialysis mentioned,True,True,True,True
+26627501,2016,False,Kidney disease or dialysis mentioned,False,False,True,False
+30181717,2018,True,Kidney disease or dialysis mentioned,False,False,False,False
+33315786,2021,True,Neither mentioned,False,False,False,False
+25960299,2015,True,Non-uraemic / normal kidney function stated,False,False,False,False
+33166270,2020,True,Kidney disease or dialysis mentioned,False,True,False,True
+32308465,2020,False,Kidney disease or dialysis mentioned,False,True,True,True
+42435048,2026,False,Kidney disease or dialysis mentioned,False,True,True,False
+31849003,2020,True,Kidney disease or dialysis mentioned,False,True,True,False
+30176675,2018,False,Kidney disease or dialysis mentioned,False,False,True,False
+30574812,2019,False,Kidney disease or dialysis mentioned,False,False,True,False
+19380668,2009,True,Kidney disease or dialysis mentioned,False,False,False,True
+36036088,2023,False,Kidney disease or dialysis mentioned,False,False,True,True
+38558589,2024,True,Kidney disease or dialysis mentioned,False,False,True,True
+40535409,2025,True,Kidney disease or dialysis mentioned,True,False,False,True
+11045312,2000,True,Kidney disease or dialysis mentioned,False,False,True,True

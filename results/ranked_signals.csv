@@ -1,0 +1,17 @@
+rank,drug,adr,faers_pt,faers_reports,PRR,ROR,ROR_CI_lower,EBGM,EB05,faers_signal,cooc_abstracts_all200,cooc_abstracts_discovery,cooc_abstracts_focus,supports_discovery,negates_discovery,uncertain_discovery,design_score,seriousness,tfidf_similarity,faers_score,literature_score,priority_score,rank_median,rank_p05,rank_p95,top3_share,rank_without_faers_score,rank_without_literature_score,rank_without_design_score,rank_without_seriousness
+1,Warfarin,INR increased,International normalised ratio increased,91.0,190.2339,215.1187,167.6835,134.0198,112.4629,True,7,7,0,3,0,0,0.9,0.4,0.0199,0.9935,0.3965,0.7114,3.0,1.0,11.0,0.6816,4.0,1.0,1.0,1.0
+2,Warfarin,Haemorrhage (unspecified),Haemorrhage,50.0,6.5587,6.9378,5.2014,6.475,5.1044,True,65,58,7,32,3,7,1.0,0.8,0.109,0.3429,1.0,0.7072,1.0,1.0,6.0,0.7936,1.0,5.0,2.0,2.0
+3,Warfarin,Intracranial haemorrhage,Haemorrhage intracranial,15.0,21.8526,22.2599,13.2254,20.0832,12.9268,True,14,12,2,6,0,2,0.9,1.0,0.0744,0.5384,0.5565,0.6673,2.0,1.0,4.0,0.913,2.0,4.0,4.0,3.0
+4,Warfarin,Subdural haematoma,Subdural haematoma,34.0,51.9553,54.2684,37.9163,45.2195,33.8497,True,1,1,0,1,0,0,0.4,1.0,0.005,0.7409,0.1982,0.5658,4.0,2.0,6.0,0.3146,6.0,3.0,5.0,4.0
+5,Warfarin,Calciphylaxis,Calciphylaxis,26.0,348.1151,360.0371,219.6282,161.6879,115.9834,True,92,0,92,0,0,0,0.0,1.0,0.0,1.0,0.0,0.55,7.0,1.0,11.0,0.215,11.0,2.0,3.0,6.0
+6,Warfarin,Haematoma (other),Haematoma,20.0,19.3244,19.8047,12.6109,18.1305,12.398,True,12,11,1,4,2,2,0.4,0.8,0.0448,0.5296,0.4603,0.5299,5.0,3.0,6.0,0.0802,3.0,6.0,6.0,5.0
+7,Warfarin,Skin necrosis,Skin necrosis,5.0,24.0316,24.1796,9.852,19.8958,9.1695,True,20,3,17,3,0,0,0.4,0.8,0.0208,0.4662,0.3965,0.4854,6.0,5.0,7.0,0.0,5.0,7.0,7.0,7.0
+8,Warfarin,Gastrointestinal haemorrhage,Gastrointestinal haemorrhage,48.0,8.3827,8.8648,6.6065,8.2359,6.4602,True,7,5,2,1,1,1,0.2,0.8,0.0507,0.3925,0.1982,0.3665,8.0,7.0,10.0,0.0,10.0,8.0,8.0,8.0
+9,Warfarin,Haematuria,Haematuria,24.0,15.0291,15.4727,10.2521,14.3753,10.1694,True,2,2,0,0,0,0,0.0,0.4,0.0,0.4879,0.0,0.2552,12.0,9.0,13.0,0.0,13.0,9.0,9.0,9.0
+10,Warfarin,Warfarin embryopathy,Foetal warfarin syndrome,,,,,,,False,3,3,0,1,0,0,0.2,1.0,0.0488,0.0,0.1982,0.2395,9.0,5.0,14.0,0.002,7.0,11.0,11.0,14.0
+11,Warfarin,Vascular calcification,Vascular calcification,,,,,,,False,20,1,19,1,0,1,0.3,0.8,0.0434,0.0,0.1982,0.2245,10.0,7.0,13.0,0.0,8.0,12.0,12.0,12.0
+12,Warfarin,Osteoporosis / fracture,Osteoporosis,,,,,,,False,2,2,0,1,0,0,0.3,0.8,0.0213,0.0,0.1982,0.2245,10.0,7.0,13.0,0.0,8.0,12.0,12.0,12.0
+13,Warfarin,Anaemia,Anaemia,61.0,8.1673,8.7729,6.7434,8.0363,6.4822,True,6,3,3,0,0,1,0.0,0.4,0.0142,0.3932,0.0,0.2173,13.0,10.0,14.0,0.0,13.0,10.0,10.0,10.0
+14,Warfarin,Epistaxis,Epistaxis,23.0,6.3092,6.4698,4.2634,6.2124,4.3614,True,1,1,0,0,0,0,0.0,0.2,0.0,0.3098,0.0,0.1539,15.0,11.0,15.0,0.0,15.0,14.0,14.0,11.0
+15,Warfarin,Anticoagulant-related nephropathy,Anticoagulant-related nephropathy,,,,,,,False,1,1,0,0,0,0,0.0,0.8,0.0062,0.0,0.0,0.12,14.0,12.0,15.0,0.0,12.0,15.0,15.0,15.0
+16,Warfarin,Alopecia,Alopecia,4.0,0.2855,0.2818,0.1055,0.2937,0.1233,False,0,0,0,0,0,0,0.0,0.2,0.0,0.0,0.0,0.03,16.0,16.0,16.0,0.0,15.0,16.0,16.0,15.0
